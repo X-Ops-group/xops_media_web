@@ -1,0 +1,9 @@
+site_name: xops-media-web
+site_description: "Portal de medios de X-Ops (web)."
+repo_url: https://github.com/X-Ops-group/xops_media_web
+edit_uri: edit/main/docs/
+docs_dir: docs
+nav:
+  - Inicio: index.md
+plugins:
+  - techdocs-core
