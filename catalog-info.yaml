@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: xops-media-web
+  title: xops-media-web
+  description: "Portal de medios de X-Ops (web)."
+  annotations:
+    github.com/project-slug: X-Ops-group/xops_media_web
+    backstage.io/source-location: url:https://github.com/X-Ops-group/xops_media_web
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: website
+  lifecycle: production
+  owner: group:holos-maintainers
+  system: xops
